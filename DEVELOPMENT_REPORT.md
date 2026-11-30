@@ -38,14 +38,4 @@ The integration script prints the measured loopback observations and shuts down 
 
 The project was initialized as a Git repository on main. The release includes source, tests, synthetic examples, documentation and sanitized screenshots. Database files and sidecars, generated reports, virtual environments, .env files, secrets files and caches are ignored. The local preview database is generated runtime state and is excluded from Git.
 
-At validation time GitHub CLI reported no authenticated account, and the repository had no configured remote. Public publication is pending. From the repository root, with GitHub CLI on PATH:
-
-```bash
-gh auth login --hostname github.com --git-protocol https --web
-gh auth setup-git
-gh repo create netpulse-network-monitor --public --source=. --remote=origin --push
-gh repo view --json url,visibility
-git ls-remote --exit-code origin refs/heads/main
-```
-
-After a successful push, verify PUBLIC visibility and compare the remote main revision with `git rev-parse HEAD`. The CLI returns the account-specific repository URL.
+Published on 1 December 2026. GitHub reported public visibility and `main` as the default branch. An anonymous Git read verified the initial release commit `36bc2eb`. [View the GitHub repository](https://github.com/iamkrishna21/netpulse-network-monitor).
