@@ -4,4 +4,6 @@ RUN apt-get update && apt-get install -y --no-install-recommends iproute2 iputil
 COPY requirements.txt .
 RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
+ENV NETPULSE_UI_BIND=0.0.0.0
+EXPOSE 8766
 CMD ["python","run.py"]

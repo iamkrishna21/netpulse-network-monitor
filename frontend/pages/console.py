@@ -35,10 +35,10 @@ def time_text(value):
 def start_controls():
     a, b = st.columns(2)
     if a.button("Start live monitoring", type="primary", width="stretch"):
-        call("/monitoring/start", "POST", body={"mode": "live"})
+        st.session_state["new_run_id"] = call("/monitoring/start", "POST", body={"mode": "live"})["run_id"]
         st.rerun()
     if b.button("Start simulated demo", width="stretch"):
-        call("/monitoring/start", "POST", body={"mode": "demo"})
+        st.session_state["new_run_id"] = call("/monitoring/start", "POST", body={"mode": "demo"})["run_id"]
         st.rerun()
 
 
@@ -237,10 +237,11 @@ def route_page(r):
     c, trace = traces[-1]
     st.caption(f"Target {trace['target']} · {time_text(c['timestamp'])}")
     a, b, d = st.columns(3)
-    a.metric("Destination", "Reached" if trace["reached"] else "Unconfirmed", border=True)
-    b.metric("Destination TTL", trace["hop_count"] or "—", border=True)
-    d.metric("First silent TTL", trace["first_silent_ttl"] or "—", border=True)
-    table(trace["hops"], ["ttl", "ip", "rtt_ms", "marker"])
+    st.caption(trace.get("method", "Simulated trace" if r["run"]["mode"] == "demo" else "Route probe"))
+    a.metric("Destination", "Reached" if trace.get("reached") else "Unconfirmed", border=True)
+    b.metric("Destination TTL", trace.get("hop_count") or "—", border=True)
+    d.metric("First silent TTL", trace.get("first_silent_ttl") or "—", border=True)
+    table(trace.get("hops", []), ["ttl", "ip", "rtt_ms", "marker"])
     st.caption(
         "A silent hop means no TTL response arrived before the deadline. Later hops may still reply. This trace cannot establish transit packet loss."
     )
@@ -373,19 +374,82 @@ def configuration():
     st.subheader("Local IPv4 interfaces")
     table(rows, ["name", "ip", "netmask", "cidr", "gateway", "up", "default"])
     st.subheader("Monitoring settings")
-    st.caption(
-        "Save a complete configuration for the next live run. Choose on-link local targets and explicit resolver, service and internet endpoints."
-    )
+    st.caption("Changes take effect when the next live run starts.")
+    names = list(dict.fromkeys(r["name"] for r in rows if r["up"]))
+    options = [None, *names]
     with st.form("settings"):
-        source = st.text_area("Configuration (JSON)", value=json.dumps(cfg, indent=2), height=400)
+        a, b = st.columns(2)
+        iface = a.selectbox(
+            "Monitoring interface",
+            options,
+            index=options.index(cfg["interface"]) if cfg["interface"] in options else 0,
+            format_func=lambda v: v or "Automatic",
+        )
+        cidr = b.text_input(
+            "Authorized discovery CIDR", cfg["authorized_cidr"] or "", placeholder="Blank disables discovery"
+        )
+        gateway = st.checkbox("Monitor the default gateway when available", cfg["include_gateway"])
+        local = st.text_input(
+            "Local device IPv4 addresses",
+            ", ".join(cfg["local_targets"]),
+            help="Comma-separated on-link targets.",
+        )
+        internet = st.text_input(
+            "Internet reachability targets",
+            ", ".join(cfg["internet_targets"]),
+            help="Comma-separated public IPv4 literals. Blank disables these checks.",
+        )
+        services = st.text_input(
+            "TCP services",
+            ", ".join(f"{v['ip']}:{v['port']}" for v in cfg["services"]),
+            help="IPv4:port pairs separated by commas.",
+        )
+        a, b = st.columns(2)
+        servers = a.text_input("DNS server IPv4 addresses", ", ".join(cfg["dns_servers"]))
+        name = b.text_input("DNS query name", cfg["dns_name"])
+        route = st.text_input("Traceroute destination IPv4", cfg["route_target"] or "")
+        updated = dict(cfg)
+        with st.expander("Timing, limits and alert thresholds"):
+            for key, label, lo, hi in [
+                ("interval_s", "Interval after each completed cycle (s)", 2, 3600),
+                ("timeout_s", "Probe timeout (s)", 0.2, 5.0),
+                ("attempts", "Echo attempts per target", 2, 6),
+                ("concurrency", "Concurrent probes", 1, 16),
+                ("dns_port", "DNS service port", 1, 65535),
+                ("route_every", "Cycles between traces", 1, 120),
+                ("max_hops", "Maximum route TTL", 1, 20),
+                ("latency_ms", "High mean RTT (ms)", 0.0, 60000.0),
+                ("jitter_ms", "High jitter (ms)", 0.0, 60000.0),
+                ("loss_pct", "High ICMP loss (%)", 0.0, 100.0),
+            ]:
+                cast = float if isinstance(lo, float) else int
+                updated[key] = st.number_input(label, min_value=lo, max_value=hi, value=cast(cfg[key]))
         if st.form_submit_button("Save configuration", type="primary"):
+
+            def entries(value):
+                return [v.strip() for v in value.split(",") if v.strip()]
+
             try:
-                body = json.loads(source)
-            except ValueError as exc:
-                st.error(f"Invalid JSON · {exc}")
-            else:
-                call("/network/config", "PUT", body=body)
-                st.success("Configuration saved for the next run.")
+                endpoints = []
+                for value in entries(services):
+                    host, port = value.rsplit(":", 1)
+                    endpoints.append({"ip": host.strip(), "port": int(port)})
+            except ValueError:
+                st.error("Each TCP service needs an IPv4 address and numeric port separated by a colon.")
+                return
+            updated.update(
+                interface=iface,
+                authorized_cidr=cidr.strip() or None,
+                include_gateway=gateway,
+                local_targets=entries(local),
+                internet_targets=entries(internet),
+                services=endpoints,
+                dns_servers=entries(servers),
+                dns_name=name.strip(),
+                route_target=route.strip() or None,
+            )
+            call("/network/config", "PUT", body=updated)
+            st.success("Configuration saved for the next run.")
 
 
 VIEWS = {

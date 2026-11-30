@@ -67,6 +67,7 @@ def check(client, iface, port, dns_port):
     assert probes["tcp"]["state"] == "ok", probes["tcp"]
     assert probes["dns"]["answers"] == ["127.0.0.1"], probes["dns"]
     assert probes["icmp"]["received"] == cfg["attempts"], probes["icmp"]
+    assert probes["route"]["reached"] and probes["route"]["hop_count"] == 1, probes["route"]
     assert "observations" in client.get("/reports", params={"format": "csv"}).raise_for_status().text
     print(
         json.dumps(

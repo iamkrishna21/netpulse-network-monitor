@@ -81,7 +81,7 @@ def diagnose(rows, settings):
                 continue
             markers = [
                 h
-                for h in r["hops"]
+                for h in r.get("hops", [])
                 if h["marker"] in ("!N", "!H")
                 and h["ip"]
                 and h["ttl"] > 1

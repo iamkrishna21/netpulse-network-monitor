@@ -42,6 +42,8 @@ def render(title):
     if not runs:
         console.empty()
         return
+    if "new_run_id" in st.session_state:
+        st.session_state[f"run-{title}"] = st.session_state.pop("new_run_id")
     a, b = st.columns([3, 2])
     rid = a.selectbox(
         "Monitoring run",
@@ -56,11 +58,18 @@ def render(title):
         format_func=lambda v: f"Last {v} cycles",
         key=f"window-{title}",
     )
+    params = {"run_id": rid, "limit": limit}
+    if title == "Historical Reports":
+        before = st.number_input(
+            "End before cycle (optional)", value=None, min_value=1, step=1, placeholder="Latest cycle"
+        )
+        if before is not None:
+            params["before"] = before
     running = next(r["state"] == "running" for r in runs if r["id"] == rid)
 
     @st.fragment(run_every="5s" if running and title != "Historical Reports" else None)
     def body():
-        report = call("/reports", params={"run_id": rid, "limit": limit})
+        report = call("/reports", params=params)
         console.heading(report)
         console.VIEWS[title](report)
 

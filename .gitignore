@@ -13,3 +13,12 @@ htmlcov/
 *.log
 .streamlit/secrets.toml
 .ruff_cache/
+
+# Local reports and generated inventories
+report.json
+report.csv
+netpulse-*.json
+netpulse-*.csv
+reports/
+data/*
+!data/sample/

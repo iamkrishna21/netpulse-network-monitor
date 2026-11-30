@@ -23,7 +23,7 @@ def inventory():
         dict(
             ip=f"192.0.2.{n}",
             role=role,
-            mac=f"02:00:00:00:00:{n:02x}",
+            mac=IFACE["mac"] if role == "self" else f"02:00:00:00:00:{n:02x}",
             evidence="Simulated inventory",
             status="online",
         )

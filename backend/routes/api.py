@@ -7,7 +7,7 @@ from fastapi import APIRouter, HTTPException, Query, Request, Response
 from backend.schemas.config import Discover, Settings, Start
 from backend.services.collector import scope_key
 from backend.services.reports import build_report, csv_export
-from core.network_discovery import check_scope, discover
+from core.network_discovery import discover
 from core.network_interfaces import interfaces, select_interface
 from visualization.topology import graph_data
 
@@ -71,13 +71,14 @@ async def discovery(req: Request, body: Discover):
     async with state.discovery_lock:
         cfg = await asyncio.to_thread(state.repo.config)
         try:
-            iface = check_scope(cfg, body, await asyncio.to_thread(interfaces))
+            result = await discover(body, cfg, await asyncio.to_thread(interfaces))
         except PermissionError as exc:
             raise HTTPException(403, str(exc)) from None
         except ValueError as exc:
             raise HTTPException(422, str(exc)) from None
-        result = await discover(body, cfg, iface)
-        await asyncio.to_thread(state.repo.save_discovery, scope_key(iface, cfg), result["devices"])
+        await asyncio.to_thread(
+            state.repo.save_discovery, scope_key(result["interface"], cfg), result["devices"]
+        )
         return result
 
 

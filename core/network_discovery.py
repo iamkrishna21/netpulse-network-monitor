@@ -59,7 +59,8 @@ def arp_sweep(network, iface, timeout):
     }
 
 
-async def discover(request, settings, interface):
+async def discover(request, settings, rows):
+    interface = check_scope(settings, request, rows)
     network = request.cidr
     usable = set(str(ip) for ip in network.hosts())
     found, warnings = {}, []
@@ -105,6 +106,7 @@ async def discover(request, settings, interface):
             else ("gateway" if row["ip"] == interface["gateway"] else "device")
         )
     return dict(
+        interface=interface,
         method=method,
         warnings=warnings,
         devices=sorted(found.values(), key=lambda x: ipaddress.ip_address(x["ip"])),

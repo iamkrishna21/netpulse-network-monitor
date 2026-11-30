@@ -16,7 +16,7 @@ ROOT = Path(__file__).resolve().parent
 def main():
     api, ui = (
         int(os.environ.get(key, default))
-        for key, default in [("NETPULSE_API_PORT", 8765), ("NETPULSE_UI_PORT", 8501)]
+        for key, default in [("NETPULSE_API_PORT", 8765), ("NETPULSE_UI_PORT", 8766)]
     )
     if api == ui:
         raise SystemExit("Choose distinct API and dashboard ports.")
@@ -74,7 +74,7 @@ def main():
                     "--server.port",
                     str(ui),
                     "--server.address",
-                    "127.0.0.1",
+                    os.environ.get("NETPULSE_UI_BIND", "127.0.0.1"),
                     "--server.headless",
                     "true",
                 ],
