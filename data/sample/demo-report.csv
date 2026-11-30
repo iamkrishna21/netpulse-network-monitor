@@ -1,0 +1,547 @@
+run_id,mode,section,sequence,timestamp,target,field,value
+1,demo,window,,,,cycles,3
+1,demo,window,,,,start,2026-11-30T20:28:32.266546+00:00
+1,demo,window,,,,end,2026-11-30T20:29:02.266546+00:00
+1,demo,summary,,,,devices,5
+1,demo,summary,,,,discovered,5
+1,demo,summary,,,,online,5
+1,demo,summary,,,,offline,0
+1,demo,summary,,,,gateway,ok
+1,demo,summary,,,,avg_ms,23.639
+1,demo,summary,,,,min_ms,0.3
+1,demo,summary,,,,max_ms,184
+1,demo,summary,,,,loss_pct,3.57
+1,demo,summary,,,,sent,84
+1,demo,summary,,,,received,81
+1,demo,summary,,,,gateway_cycles,3
+1,demo,summary,,,,uptime_pct,100.0
+1,demo,summary,,,,active_alerts,3
+1,demo,device,,,192.0.2.10,ip,192.0.2.10
+1,demo,device,,,192.0.2.10,role,self
+1,demo,device,,,192.0.2.10,mac,02:00:00:00:00:10
+1,demo,device,,,192.0.2.10,evidence,Simulated inventory
+1,demo,device,,,192.0.2.10,status,online
+1,demo,device,,,192.0.2.1,ip,192.0.2.1
+1,demo,device,,,192.0.2.1,role,gateway
+1,demo,device,,,192.0.2.1,mac,02:00:00:00:00:01
+1,demo,device,,,192.0.2.1,evidence,Simulated inventory
+1,demo,device,,,192.0.2.1,status,online
+1,demo,device,,,192.0.2.21,ip,192.0.2.21
+1,demo,device,,,192.0.2.21,role,device
+1,demo,device,,,192.0.2.21,mac,02:00:00:00:00:15
+1,demo,device,,,192.0.2.21,evidence,Simulated inventory
+1,demo,device,,,192.0.2.21,status,online
+1,demo,device,,,192.0.2.32,ip,192.0.2.32
+1,demo,device,,,192.0.2.32,role,device
+1,demo,device,,,192.0.2.32,mac,02:00:00:00:00:20
+1,demo,device,,,192.0.2.32,evidence,Simulated inventory
+1,demo,device,,,192.0.2.32,status,online
+1,demo,device,,,192.0.2.43,ip,192.0.2.43
+1,demo,device,,,192.0.2.43,role,device
+1,demo,device,,,192.0.2.43,mac,02:00:00:00:00:2b
+1,demo,device,,,192.0.2.43,evidence,Simulated inventory
+1,demo,device,,,192.0.2.43,status,online
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,kind,icmp
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,target,192.0.2.10
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,role,self
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,state,ok
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,samples_ms,"[0.3, 0.32, 0.33, 0.34]"
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,sent,4
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,received,4
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,loss_pct,0.0
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,avg_ms,0.323
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,min_ms,0.3
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,max_ms,0.34
+1,demo,observations/1,18,2026-11-30T20:28:32.266546+00:00,192.0.2.10,jitter_ms,0.013
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,kind,icmp
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,target,192.0.2.1
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,role,gateway
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,state,ok
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,samples_ms,"[2.21, 2.24, 2.22, 2.16]"
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,sent,4
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,received,4
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,loss_pct,0.0
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,avg_ms,2.208
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,min_ms,2.16
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,max_ms,2.24
+1,demo,observations/2,18,2026-11-30T20:28:32.266546+00:00,192.0.2.1,jitter_ms,0.037
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,kind,icmp
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,target,192.0.2.21
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,role,local
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,state,ok
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,samples_ms,"[4.43, 4.29, 4.1, 3.88]"
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,sent,4
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,received,4
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,loss_pct,0.0
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,avg_ms,4.175
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,min_ms,3.88
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,max_ms,4.43
+1,demo,observations/3,18,2026-11-30T20:28:32.266546+00:00,192.0.2.21,jitter_ms,0.183
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,kind,icmp
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,target,192.0.2.32
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,role,local
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,state,ok
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,samples_ms,"[8.1, 7.68, 7.32, 7.09]"
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,sent,4
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,received,4
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,loss_pct,0.0
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,avg_ms,7.547
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,min_ms,7.09
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,max_ms,8.1
+1,demo,observations/4,18,2026-11-30T20:28:32.266546+00:00,192.0.2.32,jitter_ms,0.337
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,kind,icmp
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,target,192.0.2.43
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,role,local
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,state,ok
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,samples_ms,"[5.44, 5.3, 5.3, 5.44]"
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,sent,4
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,received,4
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,loss_pct,0.0
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,avg_ms,5.37
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,min_ms,5.3
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,max_ms,5.44
+1,demo,observations/5,18,2026-11-30T20:28:32.266546+00:00,192.0.2.43,jitter_ms,0.093
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,kind,icmp
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,role,external
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,samples_ms,"[23.93, 24.68, 25.89, 27.32]"
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,sent,4
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,received,4
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,loss_pct,0.0
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,avg_ms,25.455
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,min_ms,23.93
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,max_ms,27.32
+1,demo,observations/6,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,jitter_ms,1.13
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,kind,icmp
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,role,external
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,state,ok
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,samples_ms,"[128, null, 182, 139]"
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,sent,4
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,received,3
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,loss_pct,25.0
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,avg_ms,149.667
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,min_ms,128
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,max_ms,182
+1,demo,observations/7,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,jitter_ms,43
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,kind,dns
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,target,192.0.2.53
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,query,demo.example
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,role,resolver
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,state,ok
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,responded,True
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,transport,UDP
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,dns_ms,6.5
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,rcode,NOERROR
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,reason,
+1,demo,observations/8,18,2026-11-30T20:28:32.266546+00:00,192.0.2.53,answers,"[""198.51.100.10""]"
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,kind,dns
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,target,192.0.2.54
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,query,demo.example
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,role,resolver
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,state,ok
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,responded,True
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,transport,UDP
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,dns_ms,6.5
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,rcode,NOERROR
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,reason,
+1,demo,observations/9,18,2026-11-30T20:28:32.266546+00:00,192.0.2.54,answers,"[""198.51.100.10""]"
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,kind,tcp
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,role,external
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,port,443
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,connect_ms,27.75
+1,demo,observations/10,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,reason,
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,kind,route
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,role,route
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,reached,True
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,observed_ttls,4
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,hop_count,4
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,first_silent_ttl,2
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,hops,"[{""ttl"": 1, ""ip"": ""192.0.2.1"", ""rtt_ms"": 2.1, ""marker"": null}, {""ttl"": 2, ""ip"": null, ""rtt_ms"": null, ""marker"": null}, {""ttl"": 3, ""ip"": ""203.0.113.1"", ""rtt_ms"": 18.4, ""marker"": null}, {""ttl"": 4, ""ip"": ""198.51.100.10"", ""rtt_ms"": 31.8, ""marker"": null}]"
+1,demo,observations/11,18,2026-11-30T20:28:32.266546+00:00,198.51.100.10,detail,Simulated TTL responses
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,code,latency
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,problem,High round-trip latency
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,severity,warning
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,likely_cause,"Queuing, path distance or endpoint scheduling."
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,strength,measured
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,evidence,"[""203.0.113.20 measured 149.667ms (threshold 100ms, 4 probes).""]"
+1,demo,findings/1,18,2026-11-30T20:28:32.266546+00:00,,recommendations,"[""Compare wired and wireless measurements to the same target."", ""Compare with the gateway RTT and inspect link utilization.""]"
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,code,loss
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,problem,Excessive ICMP loss
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,severity,warning
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,likely_cause,"Echo requests or replies dropped, delayed or rate-limited."
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,strength,measured
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,evidence,"[""203.0.113.20 measured 25% (threshold 25%, 4 probes).""]"
+1,demo,findings/2,18,2026-11-30T20:28:32.266546+00:00,,recommendations,"[""Repeat a longer ICMP sample and compare with a TCP service."", ""Inspect link errors and congestion along the suspected segment.""]"
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,code,unstable
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,problem,Unstable round-trip timing
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,severity,warning
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,likely_cause,"Variable queuing, radio contention or scheduling delays."
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,strength,measured
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,evidence,"[""203.0.113.20 measured 43ms (threshold 25ms, 4 probes).""]"
+1,demo,findings/3,18,2026-11-30T20:28:32.266546+00:00,,recommendations,"[""Compare successive RTTs while the link is idle."", ""Check Wi-Fi signal, roaming events and interface error counters.""]"
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,metric,avg_ms
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,current,149.667
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,mean,33.921
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,sd,2.58
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,baseline_n,17
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,threshold,41.66
+1,demo,anomalies/1,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,metric,loss_pct
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,current,25.0
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,mean,0.0
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,sd,0.0
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,baseline_n,17
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,threshold,10.0
+1,demo,anomalies/2,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,metric,jitter_ms
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,current,43
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,mean,1.138
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,sd,0.408
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,baseline_n,17
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,threshold,6.138
+1,demo,anomalies/3,18,2026-11-30T20:28:32.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,kind,icmp
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,target,192.0.2.10
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,role,self
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,state,ok
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,samples_ms,"[0.32, 0.33, 0.34, 0.33]"
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,sent,4
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,received,4
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,loss_pct,0.0
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,avg_ms,0.33
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,min_ms,0.32
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,max_ms,0.34
+1,demo,observations/1,19,2026-11-30T20:28:47.266546+00:00,192.0.2.10,jitter_ms,0.01
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,kind,icmp
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,target,192.0.2.1
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,role,gateway
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,state,ok
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,samples_ms,"[2.24, 2.2, 2.12, 2.01]"
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,sent,4
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,received,4
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,loss_pct,0.0
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,avg_ms,2.143
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,min_ms,2.01
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,max_ms,2.24
+1,demo,observations/2,19,2026-11-30T20:28:47.266546+00:00,192.0.2.1,jitter_ms,0.077
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,kind,icmp
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,target,192.0.2.21
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,role,local
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,state,ok
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,samples_ms,"[4.19, 3.98, 3.77, 3.61]"
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,sent,4
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,received,4
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,loss_pct,0.0
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,avg_ms,3.888
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,min_ms,3.61
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,max_ms,4.19
+1,demo,observations/3,19,2026-11-30T20:28:47.266546+00:00,192.0.2.21,jitter_ms,0.193
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,kind,icmp
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,target,192.0.2.32
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,role,local
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,state,ok
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,samples_ms,"[7.46, 7.17, 7.04, 7.11]"
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,sent,4
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,received,4
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,loss_pct,0.0
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,avg_ms,7.195
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,min_ms,7.04
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,max_ms,7.46
+1,demo,observations/4,19,2026-11-30T20:28:47.266546+00:00,192.0.2.32,jitter_ms,0.163
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,kind,icmp
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,target,192.0.2.43
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,role,local
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,state,ok
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,samples_ms,"[5.28, 5.36, 5.56, 5.86]"
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,sent,4
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,received,4
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,loss_pct,0.0
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,avg_ms,5.515
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,min_ms,5.28
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,max_ms,5.86
+1,demo,observations/5,19,2026-11-30T20:28:47.266546+00:00,192.0.2.43,jitter_ms,0.193
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,kind,icmp
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,role,external
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,samples_ms,"[25.31, 26.68, 28.11, 29.33]"
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,sent,4
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,received,4
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,loss_pct,0.0
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,avg_ms,27.357
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,min_ms,25.31
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,max_ms,29.33
+1,demo,observations/6,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,jitter_ms,1.34
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,kind,icmp
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,role,external
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,state,ok
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,samples_ms,"[129, null, 183, 140]"
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,sent,4
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,received,3
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,loss_pct,25.0
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,avg_ms,150.667
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,min_ms,129
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,max_ms,183
+1,demo,observations/7,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,jitter_ms,43
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,kind,dns
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,target,192.0.2.53
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,query,demo.example
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,role,resolver
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,state,ok
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,responded,True
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,transport,UDP
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,dns_ms,8.3
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,rcode,NOERROR
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,reason,
+1,demo,observations/8,19,2026-11-30T20:28:47.266546+00:00,192.0.2.53,answers,"[""198.51.100.10""]"
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,kind,dns
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,target,192.0.2.54
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,query,demo.example
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,role,resolver
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,state,ok
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,responded,True
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,transport,UDP
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,dns_ms,8.3
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,rcode,NOERROR
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,reason,
+1,demo,observations/9,19,2026-11-30T20:28:47.266546+00:00,192.0.2.54,answers,"[""198.51.100.10""]"
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,kind,tcp
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,role,external
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,port,443
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,connect_ms,30.45
+1,demo,observations/10,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,reason,
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,kind,route
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,role,route
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,reached,True
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,observed_ttls,4
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,hop_count,4
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,first_silent_ttl,2
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,hops,"[{""ttl"": 1, ""ip"": ""192.0.2.1"", ""rtt_ms"": 2.1, ""marker"": null}, {""ttl"": 2, ""ip"": null, ""rtt_ms"": null, ""marker"": null}, {""ttl"": 3, ""ip"": ""203.0.113.1"", ""rtt_ms"": 18.4, ""marker"": null}, {""ttl"": 4, ""ip"": ""198.51.100.10"", ""rtt_ms"": 31.8, ""marker"": null}]"
+1,demo,observations/11,19,2026-11-30T20:28:47.266546+00:00,198.51.100.10,detail,Simulated TTL responses
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,code,latency
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,problem,High round-trip latency
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,severity,warning
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,likely_cause,"Queuing, path distance or endpoint scheduling."
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,strength,measured
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,evidence,"[""203.0.113.20 measured 150.667ms (threshold 100ms, 4 probes).""]"
+1,demo,findings/1,19,2026-11-30T20:28:47.266546+00:00,,recommendations,"[""Compare wired and wireless measurements to the same target."", ""Compare with the gateway RTT and inspect link utilization.""]"
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,code,loss
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,problem,Excessive ICMP loss
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,severity,warning
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,likely_cause,"Echo requests or replies dropped, delayed or rate-limited."
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,strength,measured
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,evidence,"[""203.0.113.20 measured 25% (threshold 25%, 4 probes).""]"
+1,demo,findings/2,19,2026-11-30T20:28:47.266546+00:00,,recommendations,"[""Repeat a longer ICMP sample and compare with a TCP service."", ""Inspect link errors and congestion along the suspected segment.""]"
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,code,unstable
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,problem,Unstable round-trip timing
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,severity,warning
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,likely_cause,"Variable queuing, radio contention or scheduling delays."
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,strength,measured
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,evidence,"[""203.0.113.20 measured 43ms (threshold 25ms, 4 probes).""]"
+1,demo,findings/3,19,2026-11-30T20:28:47.266546+00:00,,recommendations,"[""Compare successive RTTs while the link is idle."", ""Check Wi-Fi signal, roaming events and interface error counters.""]"
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,metric,avg_ms
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,current,150.667
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,mean,40.351
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,sd,26.631
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,baseline_n,18
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,threshold,120.245
+1,demo,anomalies/1,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,metric,loss_pct
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,current,25.0
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,mean,1.389
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,sd,5.727
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,baseline_n,18
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,threshold,18.568
+1,demo,anomalies/2,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,kind,icmp
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,port,
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,query,
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,metric,jitter_ms
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,current,43
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,mean,3.463
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,sd,9.597
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,baseline_n,18
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,threshold,32.255
+1,demo,anomalies/3,19,2026-11-30T20:28:47.266546+00:00,203.0.113.20,detail,Above the rolling mean plus the larger of 3 SD and the noise floor.
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,kind,icmp
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,target,192.0.2.10
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,role,self
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,state,ok
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,samples_ms,"[0.34, 0.33, 0.33, 0.31]"
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,sent,4
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,received,4
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,loss_pct,0.0
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,avg_ms,0.328
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,min_ms,0.31
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,max_ms,0.34
+1,demo,observations/1,20,2026-11-30T20:29:02.266546+00:00,192.0.2.10,jitter_ms,0.01
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,kind,icmp
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,target,192.0.2.1
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,role,gateway
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,state,ok
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,samples_ms,"[2.16, 2.06, 1.95, 1.86]"
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,sent,4
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,received,4
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,loss_pct,0.0
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,avg_ms,2.008
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,min_ms,1.86
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,max_ms,2.16
+1,demo,observations/2,20,2026-11-30T20:29:02.266546+00:00,192.0.2.1,jitter_ms,0.1
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,kind,icmp
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,target,192.0.2.21
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,role,local
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,state,ok
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,samples_ms,"[3.86, 3.68, 3.55, 3.52]"
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,sent,4
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,received,4
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,loss_pct,0.0
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,avg_ms,3.652
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,min_ms,3.52
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,max_ms,3.86
+1,demo,observations/3,20,2026-11-30T20:29:02.266546+00:00,192.0.2.21,jitter_ms,0.113
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,kind,icmp
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,target,192.0.2.32
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,role,local
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,state,ok
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,samples_ms,"[7.08, 7.05, 7.22, 7.54]"
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,sent,4
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,received,4
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,loss_pct,0.0
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,avg_ms,7.223
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,min_ms,7.05
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,max_ms,7.54
+1,demo,observations/4,20,2026-11-30T20:29:02.266546+00:00,192.0.2.32,jitter_ms,0.173
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,kind,icmp
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,target,192.0.2.43
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,role,local
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,state,ok
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,samples_ms,"[5.46, 5.72, 6.04, 6.35]"
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,sent,4
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,received,4
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,loss_pct,0.0
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,avg_ms,5.893
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,min_ms,5.46
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,max_ms,6.35
+1,demo,observations/5,20,2026-11-30T20:29:02.266546+00:00,192.0.2.43,jitter_ms,0.297
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,kind,icmp
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,role,external
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,samples_ms,"[27.49, 28.83, 29.81, 30.23]"
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,sent,4
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,received,4
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,loss_pct,0.0
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,avg_ms,29.09
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,min_ms,27.49
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,max_ms,30.23
+1,demo,observations/6,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,jitter_ms,0.913
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,kind,icmp
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,target,203.0.113.20
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,role,external
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,state,ok
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,samples_ms,"[130, null, 184, 141]"
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,sent,4
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,received,3
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,loss_pct,25.0
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,avg_ms,151.667
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,min_ms,130
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,max_ms,184
+1,demo,observations/7,20,2026-11-30T20:29:02.266546+00:00,203.0.113.20,jitter_ms,43
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,kind,dns
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,target,192.0.2.53
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,query,demo.example
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,role,resolver
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,state,ok
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,responded,True
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,transport,UDP
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,dns_ms,9.83
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,rcode,NOERROR
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,reason,
+1,demo,observations/8,20,2026-11-30T20:29:02.266546+00:00,192.0.2.53,answers,"[""198.51.100.10""]"
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,kind,dns
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,target,192.0.2.54
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,query,demo.example
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,role,resolver
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,state,ok
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,responded,True
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,transport,UDP
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,dns_ms,9.83
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,rcode,NOERROR
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,reason,
+1,demo,observations/9,20,2026-11-30T20:29:02.266546+00:00,192.0.2.54,answers,"[""198.51.100.10""]"
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,kind,tcp
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,role,external
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,port,443
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,connect_ms,32.74
+1,demo,observations/10,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,reason,
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,kind,route
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,role,route
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,target,198.51.100.10
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,state,ok
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,reached,True
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,observed_ttls,4
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,hop_count,4
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,first_silent_ttl,2
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,hops,"[{""ttl"": 1, ""ip"": ""192.0.2.1"", ""rtt_ms"": 2.1, ""marker"": null}, {""ttl"": 2, ""ip"": null, ""rtt_ms"": null, ""marker"": null}, {""ttl"": 3, ""ip"": ""203.0.113.1"", ""rtt_ms"": 18.4, ""marker"": null}, {""ttl"": 4, ""ip"": ""198.51.100.10"", ""rtt_ms"": 31.8, ""marker"": null}]"
+1,demo,observations/11,20,2026-11-30T20:29:02.266546+00:00,198.51.100.10,detail,Simulated TTL responses
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,code,latency
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,problem,High round-trip latency
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,severity,warning
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,likely_cause,"Queuing, path distance or endpoint scheduling."
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,strength,measured
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,evidence,"[""203.0.113.20 measured 151.667ms (threshold 100ms, 4 probes).""]"
+1,demo,findings/1,20,2026-11-30T20:29:02.266546+00:00,,recommendations,"[""Compare wired and wireless measurements to the same target."", ""Compare with the gateway RTT and inspect link utilization.""]"
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,code,loss
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,problem,Excessive ICMP loss
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,severity,warning
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,likely_cause,"Echo requests or replies dropped, delayed or rate-limited."
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,strength,measured
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,evidence,"[""203.0.113.20 measured 25% (threshold 25%, 4 probes).""]"
+1,demo,findings/2,20,2026-11-30T20:29:02.266546+00:00,,recommendations,"[""Repeat a longer ICMP sample and compare with a TCP service."", ""Inspect link errors and congestion along the suspected segment.""]"
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,code,unstable
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,problem,Unstable round-trip timing
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,severity,warning
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,likely_cause,"Variable queuing, radio contention or scheduling delays."
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,strength,measured
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,evidence,"[""203.0.113.20 measured 43ms (threshold 25ms, 4 probes).""]"
+1,demo,findings/3,20,2026-11-30T20:29:02.266546+00:00,,recommendations,"[""Compare successive RTTs while the link is idle."", ""Check Wi-Fi signal, roaming events and interface error counters.""]"
+1,demo,recommendation,,,,action,"Check Wi-Fi signal, roaming events and interface error counters."
+1,demo,recommendation,,,,action,Compare successive RTTs while the link is idle.
+1,demo,recommendation,,,,action,Compare wired and wireless measurements to the same target.
+1,demo,recommendation,,,,action,Compare with the gateway RTT and inspect link utilization.
+1,demo,recommendation,,,,action,Inspect link errors and congestion along the suspected segment.
+1,demo,recommendation,,,,action,Repeat a longer ICMP sample and compare with a TCP service.

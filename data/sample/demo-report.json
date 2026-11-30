@@ -1,0 +1,1554 @@
+{
+  "run": {
+    "id": 1,
+    "mode": "demo",
+    "started": "2026-11-30T20:24:17.266546+00:00",
+    "ended": "2026-11-30T20:29:02.355+00:00",
+    "state": "stopped",
+    "settings": {
+      "authorized_cidr": null,
+      "interface": null,
+      "include_gateway": true,
+      "local_targets": [],
+      "internet_targets": [],
+      "services": [],
+      "dns_servers": [],
+      "dns_port": 53,
+      "dns_name": "example.org",
+      "route_target": null,
+      "route_every": 6,
+      "max_hops": 8,
+      "interval_s": 15,
+      "timeout_s": 1.0,
+      "attempts": 4,
+      "concurrency": 6,
+      "latency_ms": 100.0,
+      "jitter_ms": 25.0,
+      "loss_pct": 25.0
+    },
+    "context": {
+      "interface": {
+        "name": "demo0",
+        "ip": "192.0.2.10",
+        "mac": "02:00:00:00:00:10",
+        "netmask": "255.255.255.0",
+        "cidr": "192.0.2.0/24",
+        "gateway": "192.0.2.1",
+        "up": true,
+        "default": true
+      },
+      "devices": [
+        {
+          "ip": "192.0.2.10",
+          "role": "self",
+          "mac": "02:00:00:00:00:10",
+          "evidence": "Simulated inventory",
+          "status": "online"
+        },
+        {
+          "ip": "192.0.2.1",
+          "role": "gateway",
+          "mac": "02:00:00:00:00:01",
+          "evidence": "Simulated inventory",
+          "status": "online"
+        },
+        {
+          "ip": "192.0.2.21",
+          "role": "device",
+          "mac": "02:00:00:00:00:15",
+          "evidence": "Simulated inventory",
+          "status": "online"
+        },
+        {
+          "ip": "192.0.2.32",
+          "role": "device",
+          "mac": "02:00:00:00:00:20",
+          "evidence": "Simulated inventory",
+          "status": "online"
+        },
+        {
+          "ip": "192.0.2.43",
+          "role": "device",
+          "mac": "02:00:00:00:00:2b",
+          "evidence": "Simulated inventory",
+          "status": "online"
+        }
+      ]
+    }
+  },
+  "window": {
+    "cycles": 3,
+    "start": "2026-11-30T20:28:32.266546+00:00",
+    "end": "2026-11-30T20:29:02.266546+00:00"
+  },
+  "summary": {
+    "devices": 5,
+    "discovered": 5,
+    "online": 5,
+    "offline": 0,
+    "gateway": "ok",
+    "avg_ms": 23.639,
+    "min_ms": 0.3,
+    "max_ms": 184,
+    "loss_pct": 3.57,
+    "sent": 84,
+    "received": 81,
+    "gateway_cycles": 3,
+    "uptime_pct": 100.0,
+    "active_alerts": 3
+  },
+  "devices": [
+    {
+      "ip": "192.0.2.10",
+      "role": "self",
+      "mac": "02:00:00:00:00:10",
+      "evidence": "Simulated inventory",
+      "status": "online"
+    },
+    {
+      "ip": "192.0.2.1",
+      "role": "gateway",
+      "mac": "02:00:00:00:00:01",
+      "evidence": "Simulated inventory",
+      "status": "online"
+    },
+    {
+      "ip": "192.0.2.21",
+      "role": "device",
+      "mac": "02:00:00:00:00:15",
+      "evidence": "Simulated inventory",
+      "status": "online"
+    },
+    {
+      "ip": "192.0.2.32",
+      "role": "device",
+      "mac": "02:00:00:00:00:20",
+      "evidence": "Simulated inventory",
+      "status": "online"
+    },
+    {
+      "ip": "192.0.2.43",
+      "role": "device",
+      "mac": "02:00:00:00:00:2b",
+      "evidence": "Simulated inventory",
+      "status": "online"
+    }
+  ],
+  "latest_observations": [
+    {
+      "kind": "icmp",
+      "target": "192.0.2.10",
+      "role": "self",
+      "state": "ok",
+      "samples_ms": [
+        0.34,
+        0.33,
+        0.33,
+        0.31
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 0.328,
+      "min_ms": 0.31,
+      "max_ms": 0.34,
+      "jitter_ms": 0.01
+    },
+    {
+      "kind": "icmp",
+      "target": "192.0.2.1",
+      "role": "gateway",
+      "state": "ok",
+      "samples_ms": [
+        2.16,
+        2.06,
+        1.95,
+        1.86
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 2.008,
+      "min_ms": 1.86,
+      "max_ms": 2.16,
+      "jitter_ms": 0.1
+    },
+    {
+      "kind": "icmp",
+      "target": "192.0.2.21",
+      "role": "local",
+      "state": "ok",
+      "samples_ms": [
+        3.86,
+        3.68,
+        3.55,
+        3.52
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 3.652,
+      "min_ms": 3.52,
+      "max_ms": 3.86,
+      "jitter_ms": 0.113
+    },
+    {
+      "kind": "icmp",
+      "target": "192.0.2.32",
+      "role": "local",
+      "state": "ok",
+      "samples_ms": [
+        7.08,
+        7.05,
+        7.22,
+        7.54
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 7.223,
+      "min_ms": 7.05,
+      "max_ms": 7.54,
+      "jitter_ms": 0.173
+    },
+    {
+      "kind": "icmp",
+      "target": "192.0.2.43",
+      "role": "local",
+      "state": "ok",
+      "samples_ms": [
+        5.46,
+        5.72,
+        6.04,
+        6.35
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 5.893,
+      "min_ms": 5.46,
+      "max_ms": 6.35,
+      "jitter_ms": 0.297
+    },
+    {
+      "kind": "icmp",
+      "target": "198.51.100.10",
+      "role": "external",
+      "state": "ok",
+      "samples_ms": [
+        27.49,
+        28.83,
+        29.81,
+        30.23
+      ],
+      "sent": 4,
+      "received": 4,
+      "loss_pct": 0.0,
+      "avg_ms": 29.09,
+      "min_ms": 27.49,
+      "max_ms": 30.23,
+      "jitter_ms": 0.913
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "role": "external",
+      "state": "ok",
+      "samples_ms": [
+        130,
+        null,
+        184,
+        141
+      ],
+      "sent": 4,
+      "received": 3,
+      "loss_pct": 25.0,
+      "avg_ms": 151.667,
+      "min_ms": 130,
+      "max_ms": 184,
+      "jitter_ms": 43
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.53",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 9.83,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ]
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.54",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 9.83,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ]
+    },
+    {
+      "kind": "tcp",
+      "role": "external",
+      "target": "198.51.100.10",
+      "port": 443,
+      "state": "ok",
+      "connect_ms": 32.74,
+      "reason": null
+    },
+    {
+      "kind": "route",
+      "role": "route",
+      "target": "198.51.100.10",
+      "state": "ok",
+      "reached": true,
+      "observed_ttls": 4,
+      "hop_count": 4,
+      "first_silent_ttl": 2,
+      "hops": [
+        {
+          "ttl": 1,
+          "ip": "192.0.2.1",
+          "rtt_ms": 2.1,
+          "marker": null
+        },
+        {
+          "ttl": 2,
+          "ip": null,
+          "rtt_ms": null,
+          "marker": null
+        },
+        {
+          "ttl": 3,
+          "ip": "203.0.113.1",
+          "rtt_ms": 18.4,
+          "marker": null
+        },
+        {
+          "ttl": 4,
+          "ip": "198.51.100.10",
+          "rtt_ms": 31.8,
+          "marker": null
+        }
+      ],
+      "detail": "Simulated TTL responses"
+    }
+  ],
+  "dns": [
+    {
+      "kind": "dns",
+      "target": "192.0.2.53",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 6.5,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:28:32.266546+00:00"
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.54",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 6.5,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:28:32.266546+00:00"
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.53",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 8.3,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:28:47.266546+00:00"
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.54",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 8.3,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:28:47.266546+00:00"
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.53",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 9.83,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:29:02.266546+00:00"
+    },
+    {
+      "kind": "dns",
+      "target": "192.0.2.54",
+      "query": "demo.example",
+      "role": "resolver",
+      "state": "ok",
+      "responded": true,
+      "transport": "UDP",
+      "dns_ms": 9.83,
+      "rcode": "NOERROR",
+      "reason": null,
+      "answers": [
+        "198.51.100.10"
+      ],
+      "timestamp": "2026-11-30T20:29:02.266546+00:00"
+    }
+  ],
+  "findings": [
+    {
+      "code": "latency",
+      "problem": "High round-trip latency",
+      "severity": "warning",
+      "likely_cause": "Queuing, path distance or endpoint scheduling.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 149.667ms (threshold 100ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare wired and wireless measurements to the same target.",
+        "Compare with the gateway RTT and inspect link utilization."
+      ],
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "code": "loss",
+      "problem": "Excessive ICMP loss",
+      "severity": "warning",
+      "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+      ],
+      "recommendations": [
+        "Repeat a longer ICMP sample and compare with a TCP service.",
+        "Inspect link errors and congestion along the suspected segment."
+      ],
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "code": "unstable",
+      "problem": "Unstable round-trip timing",
+      "severity": "warning",
+      "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare successive RTTs while the link is idle.",
+        "Check Wi-Fi signal, roaming events and interface error counters."
+      ],
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "code": "latency",
+      "problem": "High round-trip latency",
+      "severity": "warning",
+      "likely_cause": "Queuing, path distance or endpoint scheduling.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 150.667ms (threshold 100ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare wired and wireless measurements to the same target.",
+        "Compare with the gateway RTT and inspect link utilization."
+      ],
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    },
+    {
+      "code": "loss",
+      "problem": "Excessive ICMP loss",
+      "severity": "warning",
+      "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+      ],
+      "recommendations": [
+        "Repeat a longer ICMP sample and compare with a TCP service.",
+        "Inspect link errors and congestion along the suspected segment."
+      ],
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    },
+    {
+      "code": "unstable",
+      "problem": "Unstable round-trip timing",
+      "severity": "warning",
+      "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare successive RTTs while the link is idle.",
+        "Check Wi-Fi signal, roaming events and interface error counters."
+      ],
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    },
+    {
+      "code": "latency",
+      "problem": "High round-trip latency",
+      "severity": "warning",
+      "likely_cause": "Queuing, path distance or endpoint scheduling.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 151.667ms (threshold 100ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare wired and wireless measurements to the same target.",
+        "Compare with the gateway RTT and inspect link utilization."
+      ],
+      "timestamp": "2026-11-30T20:29:02.266546+00:00",
+      "sequence": 20
+    },
+    {
+      "code": "loss",
+      "problem": "Excessive ICMP loss",
+      "severity": "warning",
+      "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+      ],
+      "recommendations": [
+        "Repeat a longer ICMP sample and compare with a TCP service.",
+        "Inspect link errors and congestion along the suspected segment."
+      ],
+      "timestamp": "2026-11-30T20:29:02.266546+00:00",
+      "sequence": 20
+    },
+    {
+      "code": "unstable",
+      "problem": "Unstable round-trip timing",
+      "severity": "warning",
+      "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+      "strength": "measured",
+      "evidence": [
+        "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+      ],
+      "recommendations": [
+        "Compare successive RTTs while the link is idle.",
+        "Check Wi-Fi signal, roaming events and interface error counters."
+      ],
+      "timestamp": "2026-11-30T20:29:02.266546+00:00",
+      "sequence": 20
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "avg_ms",
+      "current": 149.667,
+      "mean": 33.921,
+      "sd": 2.58,
+      "baseline_n": 17,
+      "threshold": 41.66,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "loss_pct",
+      "current": 25.0,
+      "mean": 0.0,
+      "sd": 0.0,
+      "baseline_n": 17,
+      "threshold": 10.0,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "jitter_ms",
+      "current": 43,
+      "mean": 1.138,
+      "sd": 0.408,
+      "baseline_n": 17,
+      "threshold": 6.138,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "sequence": 18
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "avg_ms",
+      "current": 150.667,
+      "mean": 40.351,
+      "sd": 26.631,
+      "baseline_n": 18,
+      "threshold": 120.245,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "loss_pct",
+      "current": 25.0,
+      "mean": 1.389,
+      "sd": 5.727,
+      "baseline_n": 18,
+      "threshold": 18.568,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    },
+    {
+      "kind": "icmp",
+      "target": "203.0.113.20",
+      "port": null,
+      "query": null,
+      "metric": "jitter_ms",
+      "current": 43,
+      "mean": 3.463,
+      "sd": 9.597,
+      "baseline_n": 18,
+      "threshold": 32.255,
+      "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor.",
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "sequence": 19
+    }
+  ],
+  "cycles": [
+    {
+      "sequence": 18,
+      "timestamp": "2026-11-30T20:28:32.266546+00:00",
+      "observations": [
+        {
+          "kind": "icmp",
+          "target": "192.0.2.10",
+          "role": "self",
+          "state": "ok",
+          "samples_ms": [
+            0.3,
+            0.32,
+            0.33,
+            0.34
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 0.323,
+          "min_ms": 0.3,
+          "max_ms": 0.34,
+          "jitter_ms": 0.013
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.1",
+          "role": "gateway",
+          "state": "ok",
+          "samples_ms": [
+            2.21,
+            2.24,
+            2.22,
+            2.16
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 2.208,
+          "min_ms": 2.16,
+          "max_ms": 2.24,
+          "jitter_ms": 0.037
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.21",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            4.43,
+            4.29,
+            4.1,
+            3.88
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 4.175,
+          "min_ms": 3.88,
+          "max_ms": 4.43,
+          "jitter_ms": 0.183
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.32",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            8.1,
+            7.68,
+            7.32,
+            7.09
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 7.547,
+          "min_ms": 7.09,
+          "max_ms": 8.1,
+          "jitter_ms": 0.337
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.43",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            5.44,
+            5.3,
+            5.3,
+            5.44
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 5.37,
+          "min_ms": 5.3,
+          "max_ms": 5.44,
+          "jitter_ms": 0.093
+        },
+        {
+          "kind": "icmp",
+          "target": "198.51.100.10",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            23.93,
+            24.68,
+            25.89,
+            27.32
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 25.455,
+          "min_ms": 23.93,
+          "max_ms": 27.32,
+          "jitter_ms": 1.13
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            128,
+            null,
+            182,
+            139
+          ],
+          "sent": 4,
+          "received": 3,
+          "loss_pct": 25.0,
+          "avg_ms": 149.667,
+          "min_ms": 128,
+          "max_ms": 182,
+          "jitter_ms": 43
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.53",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 6.5,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.54",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 6.5,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "tcp",
+          "role": "external",
+          "target": "198.51.100.10",
+          "port": 443,
+          "state": "ok",
+          "connect_ms": 27.75,
+          "reason": null
+        },
+        {
+          "kind": "route",
+          "role": "route",
+          "target": "198.51.100.10",
+          "state": "ok",
+          "reached": true,
+          "observed_ttls": 4,
+          "hop_count": 4,
+          "first_silent_ttl": 2,
+          "hops": [
+            {
+              "ttl": 1,
+              "ip": "192.0.2.1",
+              "rtt_ms": 2.1,
+              "marker": null
+            },
+            {
+              "ttl": 2,
+              "ip": null,
+              "rtt_ms": null,
+              "marker": null
+            },
+            {
+              "ttl": 3,
+              "ip": "203.0.113.1",
+              "rtt_ms": 18.4,
+              "marker": null
+            },
+            {
+              "ttl": 4,
+              "ip": "198.51.100.10",
+              "rtt_ms": 31.8,
+              "marker": null
+            }
+          ],
+          "detail": "Simulated TTL responses"
+        }
+      ],
+      "findings": [
+        {
+          "code": "latency",
+          "problem": "High round-trip latency",
+          "severity": "warning",
+          "likely_cause": "Queuing, path distance or endpoint scheduling.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 149.667ms (threshold 100ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare wired and wireless measurements to the same target.",
+            "Compare with the gateway RTT and inspect link utilization."
+          ]
+        },
+        {
+          "code": "loss",
+          "problem": "Excessive ICMP loss",
+          "severity": "warning",
+          "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+          ],
+          "recommendations": [
+            "Repeat a longer ICMP sample and compare with a TCP service.",
+            "Inspect link errors and congestion along the suspected segment."
+          ]
+        },
+        {
+          "code": "unstable",
+          "problem": "Unstable round-trip timing",
+          "severity": "warning",
+          "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare successive RTTs while the link is idle.",
+            "Check Wi-Fi signal, roaming events and interface error counters."
+          ]
+        }
+      ],
+      "anomalies": [
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "avg_ms",
+          "current": 149.667,
+          "mean": 33.921,
+          "sd": 2.58,
+          "baseline_n": 17,
+          "threshold": 41.66,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "loss_pct",
+          "current": 25.0,
+          "mean": 0.0,
+          "sd": 0.0,
+          "baseline_n": 17,
+          "threshold": 10.0,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "jitter_ms",
+          "current": 43,
+          "mean": 1.138,
+          "sd": 0.408,
+          "baseline_n": 17,
+          "threshold": 6.138,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        }
+      ]
+    },
+    {
+      "sequence": 19,
+      "timestamp": "2026-11-30T20:28:47.266546+00:00",
+      "observations": [
+        {
+          "kind": "icmp",
+          "target": "192.0.2.10",
+          "role": "self",
+          "state": "ok",
+          "samples_ms": [
+            0.32,
+            0.33,
+            0.34,
+            0.33
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 0.33,
+          "min_ms": 0.32,
+          "max_ms": 0.34,
+          "jitter_ms": 0.01
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.1",
+          "role": "gateway",
+          "state": "ok",
+          "samples_ms": [
+            2.24,
+            2.2,
+            2.12,
+            2.01
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 2.143,
+          "min_ms": 2.01,
+          "max_ms": 2.24,
+          "jitter_ms": 0.077
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.21",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            4.19,
+            3.98,
+            3.77,
+            3.61
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 3.888,
+          "min_ms": 3.61,
+          "max_ms": 4.19,
+          "jitter_ms": 0.193
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.32",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            7.46,
+            7.17,
+            7.04,
+            7.11
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 7.195,
+          "min_ms": 7.04,
+          "max_ms": 7.46,
+          "jitter_ms": 0.163
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.43",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            5.28,
+            5.36,
+            5.56,
+            5.86
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 5.515,
+          "min_ms": 5.28,
+          "max_ms": 5.86,
+          "jitter_ms": 0.193
+        },
+        {
+          "kind": "icmp",
+          "target": "198.51.100.10",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            25.31,
+            26.68,
+            28.11,
+            29.33
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 27.357,
+          "min_ms": 25.31,
+          "max_ms": 29.33,
+          "jitter_ms": 1.34
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            129,
+            null,
+            183,
+            140
+          ],
+          "sent": 4,
+          "received": 3,
+          "loss_pct": 25.0,
+          "avg_ms": 150.667,
+          "min_ms": 129,
+          "max_ms": 183,
+          "jitter_ms": 43
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.53",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 8.3,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.54",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 8.3,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "tcp",
+          "role": "external",
+          "target": "198.51.100.10",
+          "port": 443,
+          "state": "ok",
+          "connect_ms": 30.45,
+          "reason": null
+        },
+        {
+          "kind": "route",
+          "role": "route",
+          "target": "198.51.100.10",
+          "state": "ok",
+          "reached": true,
+          "observed_ttls": 4,
+          "hop_count": 4,
+          "first_silent_ttl": 2,
+          "hops": [
+            {
+              "ttl": 1,
+              "ip": "192.0.2.1",
+              "rtt_ms": 2.1,
+              "marker": null
+            },
+            {
+              "ttl": 2,
+              "ip": null,
+              "rtt_ms": null,
+              "marker": null
+            },
+            {
+              "ttl": 3,
+              "ip": "203.0.113.1",
+              "rtt_ms": 18.4,
+              "marker": null
+            },
+            {
+              "ttl": 4,
+              "ip": "198.51.100.10",
+              "rtt_ms": 31.8,
+              "marker": null
+            }
+          ],
+          "detail": "Simulated TTL responses"
+        }
+      ],
+      "findings": [
+        {
+          "code": "latency",
+          "problem": "High round-trip latency",
+          "severity": "warning",
+          "likely_cause": "Queuing, path distance or endpoint scheduling.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 150.667ms (threshold 100ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare wired and wireless measurements to the same target.",
+            "Compare with the gateway RTT and inspect link utilization."
+          ]
+        },
+        {
+          "code": "loss",
+          "problem": "Excessive ICMP loss",
+          "severity": "warning",
+          "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+          ],
+          "recommendations": [
+            "Repeat a longer ICMP sample and compare with a TCP service.",
+            "Inspect link errors and congestion along the suspected segment."
+          ]
+        },
+        {
+          "code": "unstable",
+          "problem": "Unstable round-trip timing",
+          "severity": "warning",
+          "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare successive RTTs while the link is idle.",
+            "Check Wi-Fi signal, roaming events and interface error counters."
+          ]
+        }
+      ],
+      "anomalies": [
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "avg_ms",
+          "current": 150.667,
+          "mean": 40.351,
+          "sd": 26.631,
+          "baseline_n": 18,
+          "threshold": 120.245,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "loss_pct",
+          "current": 25.0,
+          "mean": 1.389,
+          "sd": 5.727,
+          "baseline_n": 18,
+          "threshold": 18.568,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "port": null,
+          "query": null,
+          "metric": "jitter_ms",
+          "current": 43,
+          "mean": 3.463,
+          "sd": 9.597,
+          "baseline_n": 18,
+          "threshold": 32.255,
+          "detail": "Above the rolling mean plus the larger of 3 SD and the noise floor."
+        }
+      ]
+    },
+    {
+      "sequence": 20,
+      "timestamp": "2026-11-30T20:29:02.266546+00:00",
+      "observations": [
+        {
+          "kind": "icmp",
+          "target": "192.0.2.10",
+          "role": "self",
+          "state": "ok",
+          "samples_ms": [
+            0.34,
+            0.33,
+            0.33,
+            0.31
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 0.328,
+          "min_ms": 0.31,
+          "max_ms": 0.34,
+          "jitter_ms": 0.01
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.1",
+          "role": "gateway",
+          "state": "ok",
+          "samples_ms": [
+            2.16,
+            2.06,
+            1.95,
+            1.86
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 2.008,
+          "min_ms": 1.86,
+          "max_ms": 2.16,
+          "jitter_ms": 0.1
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.21",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            3.86,
+            3.68,
+            3.55,
+            3.52
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 3.652,
+          "min_ms": 3.52,
+          "max_ms": 3.86,
+          "jitter_ms": 0.113
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.32",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            7.08,
+            7.05,
+            7.22,
+            7.54
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 7.223,
+          "min_ms": 7.05,
+          "max_ms": 7.54,
+          "jitter_ms": 0.173
+        },
+        {
+          "kind": "icmp",
+          "target": "192.0.2.43",
+          "role": "local",
+          "state": "ok",
+          "samples_ms": [
+            5.46,
+            5.72,
+            6.04,
+            6.35
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 5.893,
+          "min_ms": 5.46,
+          "max_ms": 6.35,
+          "jitter_ms": 0.297
+        },
+        {
+          "kind": "icmp",
+          "target": "198.51.100.10",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            27.49,
+            28.83,
+            29.81,
+            30.23
+          ],
+          "sent": 4,
+          "received": 4,
+          "loss_pct": 0.0,
+          "avg_ms": 29.09,
+          "min_ms": 27.49,
+          "max_ms": 30.23,
+          "jitter_ms": 0.913
+        },
+        {
+          "kind": "icmp",
+          "target": "203.0.113.20",
+          "role": "external",
+          "state": "ok",
+          "samples_ms": [
+            130,
+            null,
+            184,
+            141
+          ],
+          "sent": 4,
+          "received": 3,
+          "loss_pct": 25.0,
+          "avg_ms": 151.667,
+          "min_ms": 130,
+          "max_ms": 184,
+          "jitter_ms": 43
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.53",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 9.83,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "dns",
+          "target": "192.0.2.54",
+          "query": "demo.example",
+          "role": "resolver",
+          "state": "ok",
+          "responded": true,
+          "transport": "UDP",
+          "dns_ms": 9.83,
+          "rcode": "NOERROR",
+          "reason": null,
+          "answers": [
+            "198.51.100.10"
+          ]
+        },
+        {
+          "kind": "tcp",
+          "role": "external",
+          "target": "198.51.100.10",
+          "port": 443,
+          "state": "ok",
+          "connect_ms": 32.74,
+          "reason": null
+        },
+        {
+          "kind": "route",
+          "role": "route",
+          "target": "198.51.100.10",
+          "state": "ok",
+          "reached": true,
+          "observed_ttls": 4,
+          "hop_count": 4,
+          "first_silent_ttl": 2,
+          "hops": [
+            {
+              "ttl": 1,
+              "ip": "192.0.2.1",
+              "rtt_ms": 2.1,
+              "marker": null
+            },
+            {
+              "ttl": 2,
+              "ip": null,
+              "rtt_ms": null,
+              "marker": null
+            },
+            {
+              "ttl": 3,
+              "ip": "203.0.113.1",
+              "rtt_ms": 18.4,
+              "marker": null
+            },
+            {
+              "ttl": 4,
+              "ip": "198.51.100.10",
+              "rtt_ms": 31.8,
+              "marker": null
+            }
+          ],
+          "detail": "Simulated TTL responses"
+        }
+      ],
+      "findings": [
+        {
+          "code": "latency",
+          "problem": "High round-trip latency",
+          "severity": "warning",
+          "likely_cause": "Queuing, path distance or endpoint scheduling.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 151.667ms (threshold 100ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare wired and wireless measurements to the same target.",
+            "Compare with the gateway RTT and inspect link utilization."
+          ]
+        },
+        {
+          "code": "loss",
+          "problem": "Excessive ICMP loss",
+          "severity": "warning",
+          "likely_cause": "Echo requests or replies dropped, delayed or rate-limited.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 25% (threshold 25%, 4 probes)."
+          ],
+          "recommendations": [
+            "Repeat a longer ICMP sample and compare with a TCP service.",
+            "Inspect link errors and congestion along the suspected segment."
+          ]
+        },
+        {
+          "code": "unstable",
+          "problem": "Unstable round-trip timing",
+          "severity": "warning",
+          "likely_cause": "Variable queuing, radio contention or scheduling delays.",
+          "strength": "measured",
+          "evidence": [
+            "203.0.113.20 measured 43ms (threshold 25ms, 4 probes)."
+          ],
+          "recommendations": [
+            "Compare successive RTTs while the link is idle.",
+            "Check Wi-Fi signal, roaming events and interface error counters."
+          ]
+        }
+      ],
+      "anomalies": []
+    }
+  ],
+  "recommendations": [
+    "Check Wi-Fi signal, roaming events and interface error counters.",
+    "Compare successive RTTs while the link is idle.",
+    "Compare wired and wireless measurements to the same target.",
+    "Compare with the gateway RTT and inspect link utilization.",
+    "Inspect link errors and congestion along the suspected segment.",
+    "Repeat a longer ICMP sample and compare with a TCP service."
+  ]
+}
