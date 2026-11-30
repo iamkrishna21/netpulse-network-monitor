@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+*.sqlite*
+*.db*
+.env
+.env.*
+!.env.example
+.DS_Store
+.coverage
+htmlcov/
+*.log
+.streamlit/secrets.toml
