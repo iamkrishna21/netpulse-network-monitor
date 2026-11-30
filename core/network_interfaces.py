@@ -12,8 +12,9 @@ def command(args):
     if not executable:
         return ""
     try:
-        return subprocess.run([executable, *args[1:]], capture_output=True, text=True,
-                              timeout=2, check=False).stdout
+        return subprocess.run(
+            [executable, *args[1:]], capture_output=True, text=True, timeout=2, check=False
+        ).stdout
     except (OSError, subprocess.TimeoutExpired):
         return ""
 
@@ -47,15 +48,29 @@ def interfaces():
                 network = ipaddress.IPv4Interface(f"{a.address}/{a.netmask}").network
             except ValueError:
                 continue
-            rows.append(dict(name=name, ip=a.address, netmask=a.netmask, cidr=str(network), mac=mac,
-                             up=bool(stats.get(name) and stats[name].isup), default=name == default,
-                             gateway=gateway if name == default else None))
+            rows.append(
+                dict(
+                    name=name,
+                    ip=a.address,
+                    netmask=a.netmask,
+                    cidr=str(network),
+                    mac=mac,
+                    up=bool(stats.get(name) and stats[name].isup),
+                    default=name == default,
+                    gateway=gateway if name == default else None,
+                )
+            )
     return rows
 
 
 def select_interface(rows, name=None, cidr=None):
-    eligible = [r for r in rows if r["up"] and (not name or r["name"] == name)
-                and (not cidr or cidr.subnet_of(ipaddress.IPv4Network(r["cidr"])))]
+    eligible = [
+        r
+        for r in rows
+        if r["up"]
+        and (not name or r["name"] == name)
+        and (not cidr or cidr.subnet_of(ipaddress.IPv4Network(r["cidr"])))
+    ]
     if not eligible:
         raise ValueError("No active IPv4 interface matches the selected interface and subnet")
     return max(eligible, key=lambda r: (r["default"], not ipaddress.ip_address(r["ip"]).is_loopback))

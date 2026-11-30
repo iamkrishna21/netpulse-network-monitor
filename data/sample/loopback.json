@@ -1,0 +1,9 @@
+{
+  "interface": "lo0",
+  "authorized_cidr": "127.0.0.1/32",
+  "include_gateway": false,
+  "local_targets": ["127.0.0.1"],
+  "services": [{"ip": "127.0.0.1", "port": 8765}],
+  "route_target": "127.0.0.1",
+  "interval_s": 5
+}

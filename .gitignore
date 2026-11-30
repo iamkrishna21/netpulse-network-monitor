@@ -12,3 +12,4 @@ __pycache__/
 htmlcov/
 *.log
 .streamlit/secrets.toml
+.ruff_cache/

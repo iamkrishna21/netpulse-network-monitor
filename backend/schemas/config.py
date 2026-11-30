@@ -2,9 +2,11 @@ from ipaddress import IPv4Address, IPv4Network
 from typing import Annotated, Literal
 
 import dns.name
-from pydantic import BaseModel, ConfigDict, Field, IPvAnyAddress, field_validator, model_validator
+from pydantic import BaseModel, ConfigDict, Field, field_validator, model_validator
 
-PRIVATE = tuple(IPv4Network(n) for n in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16", "127.0.0.0/8"))
+PRIVATE = tuple(
+    IPv4Network(n) for n in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16", "169.254.0.0/16", "127.0.0.0/8")
+)
 
 
 class Input(BaseModel):
@@ -19,7 +21,9 @@ def endpoint(value: IPv4Address) -> IPv4Address:
 
 def local_cidr(value: IPv4Network) -> IPv4Network:
     if value.num_addresses > 256 or not any(value.subnet_of(n) for n in PRIVATE):
-        raise ValueError("Choose an aligned private, link-local or loopback IPv4 CIDR with at most 256 addresses")
+        raise ValueError(
+            "Choose an aligned private, link-local or loopback IPv4 CIDR with at most 256 addresses"
+        )
     return value
 
 
@@ -38,6 +42,7 @@ class Settings(Input):
     internet_targets: list[IPv4Address] = Field(default_factory=list, max_length=6)
     services: list[Service] = Field(default_factory=list, max_length=12)
     dns_servers: list[IPv4Address] = Field(default_factory=list, max_length=6)
+    dns_port: int = Field(default=53, ge=1, le=65535)
     dns_name: str = Field(default="example.org", min_length=1, max_length=253)
     route_target: IPv4Address | None = None
     route_every: int = Field(default=6, ge=1, le=120)
@@ -59,15 +64,24 @@ class Settings(Input):
     @classmethod
     def domain(cls, v):
         import re
+
         name = v.rstrip(".")
-        if not name or any(not re.fullmatch(r"[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?", part) for part in name.split(".")):
+        if not name or any(
+            not re.fullmatch(r"[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?", part)
+            for part in name.split(".")
+        ):
             raise ValueError("Enter a DNS hostname using ASCII labels")
         dns.name.from_text(name)
         return name.lower()
 
     @model_validator(mode="after")
     def addresses(self):
-        for ip in self.local_targets + self.internet_targets + self.dns_servers + ([self.route_target] if self.route_target else []):
+        for ip in (
+            self.local_targets
+            + self.internet_targets
+            + self.dns_servers
+            + ([self.route_target] if self.route_target else [])
+        ):
             endpoint(ip)
         if any(not ip.is_global for ip in self.internet_targets):
             raise ValueError("Internet targets must be globally routable IPv4 addresses")
